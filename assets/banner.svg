@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d0d0d"/>
+      <stop offset="0.55" stop-color="#8B0000"/>
+      <stop offset="1" stop-color="#FF1E1E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#g)"/>
+  <path fill="#0d0d0d" fill-opacity="0.35" d="M0 200 C 200 160 400 240 600 200 C 800 160 1000 240 1200 200 V260 H0 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 200 C 200 160 400 240 600 200 C 800 160 1000 240 1200 200 V260 H0 Z;
+              M0 205 C 200 240 400 165 600 205 C 800 240 1000 165 1200 205 V260 H0 Z;
+              M0 200 C 200 160 400 240 600 200 C 800 160 1000 240 1200 200 V260 H0 Z"/>
+  </path>
+  <path fill="#0d0d0d" fill-opacity="0.6" d="M0 230 C 300 210 600 255 900 228 C 1050 215 1150 235 1200 230 V260 H0 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 230 C 300 210 600 255 900 228 C 1050 215 1150 235 1200 230 V260 H0 Z;
+              M0 235 C 300 255 600 212 900 238 C 1050 250 1150 225 1200 235 V260 H0 Z;
+              M0 230 C 300 210 600 255 900 228 C 1050 215 1150 235 1200 230 V260 H0 Z"/>
+  </path>
+  <text x="600" y="115" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Jonathan</text>
+  <text x="600" y="165" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#ffffff" fill-opacity="0.9">Especialista em IA &amp; Arquiteto de Soluções SaaS</text>
+</svg>

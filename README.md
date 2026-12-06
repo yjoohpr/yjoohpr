@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:8B0000,100:FF1E1E&height=200&section=header&text=Jonathan&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Especialista%20em%20IA%20%26%20Arquiteto%20de%20Solu%C3%A7%C3%B5es%20SaaS&descSize=18&descAlignY=60" alt="Jonathan" width="100%"/>
+  <img src="./assets/banner.svg" alt="Jonathan — Especialista em IA &amp; Arquiteto de Soluções SaaS" width="100%"/>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Brasil-0d0d0d?style=flat-square&labelColor=8B0000" alt="Brasil"/>
+  <img src="https://img.shields.io/badge/Local-Brasil-FF1E1E?style=flat-square&labelColor=0d0d0d" alt="Brasil"/>
   <img src="https://img.shields.io/badge/Foco-IA_%26_SaaS-FF1E1E?style=flat-square&labelColor=0d0d0d" alt="Foco"/>
   <img src="https://komarev.com/ghpvc/?username=yjoohpr&color=red&style=flat-square&label=Visitas" alt="Visitas"/>
 </p>
@@ -98,7 +98,6 @@ Desenvolvo **produtos baseados em Inteligência Artificial**, **automações int
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yjoohpr&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=FF1E1E&icon_color=FF1E1E&text_color=ffffff&locale=pt-br" alt="GitHub Stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=yjoohpr&hide_border=true&background=0d0d0d&ring=FF1E1E&fire=FF1E1E&currStreakLabel=FF1E1E&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=aaaaaa&stroke=333333&locale=pt_BR" alt="GitHub Streak"/>
 </p>
 
